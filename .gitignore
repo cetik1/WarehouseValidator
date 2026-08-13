@@ -1,0 +1,29 @@
+# Build outputs
+**/bin/
+**/obj/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.o
+
+# Visual Studio / Rider
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+
+# VS Code (local machine settings)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NuGet
+*.nupkg
+project.lock.json
